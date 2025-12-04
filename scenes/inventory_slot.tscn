@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://dcx65s08qtmhr"]
+
+[ext_resource type="Script" uid="uid://bvuwa706e76d8" path="res://scripts/inventory_slot.gd" id="1_dxvxp"]
+[ext_resource type="Texture2D" uid="uid://gy8vkvqm5v6t" path="res://assets/ui/inventory_slot.png" id="2_bxqf6"]
+
+[node name="InventorySlot" type="TextureRect"]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_dxvxp")
+
+[node name="ItemDisplayRect" type="TextureRect" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_bxqf6")

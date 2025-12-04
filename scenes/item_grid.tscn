@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://uyyrm0qqmbtn"]
+
+[ext_resource type="Script" uid="uid://bp3rxqirb0l26" path="res://scripts/item_grid.gd" id="1_kusxq"]
+
+[node name="ItemGrid" type="GridContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_kusxq")

@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://bhnl8hn71jrhp"]
+
+[ext_resource type="PackedScene" uid="uid://b8llya4o4ysqb" path="res://scenes/inventory.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://50wfmc2umwav" path="res://resources/item_data.gd" id="2_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://gbyofu5jtqpn" path="res://assets/items/mini_icon.png" id="3_sugp2"]
+
+[sub_resource type="Resource" id="Resource_sugp2"]
+script = ExtResource("2_0wfyh")
+item_name = "Godot Icon"
+texture = ExtResource("3_sugp2")
+metadata/_custom_type_script = "uid://50wfmc2umwav"
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Inventory" parent="." instance=ExtResource("1_o5qli")]
+layout_mode = 0
+items = Array[ExtResource("2_0wfyh")]([SubResource("Resource_sugp2")])

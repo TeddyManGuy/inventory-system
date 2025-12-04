@@ -11,5 +11,6 @@ config_version=5
 [application]
 
 config/name="InventorySystem"
+run/main_scene="uid://bhnl8hn71jrhp"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
